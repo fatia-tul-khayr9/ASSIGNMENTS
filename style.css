@@ -1,0 +1,145 @@
+:root{
+    --primary-color: #F2EBE3;
+    --secondary-color: #fffbf7; 
+    --title-color: #321414;
+    --subtitle-color: #E67326; 
+    --header-color1: #2E7D32;
+    --header-color2: #1565C0; 
+    --header-color3: #C62828;
+    --price-color1: #388E3C;
+    --price-color2: #1976D2;
+    --price-color3: #D32F2F;
+    --row-color1: #F1F8E9;
+    --row-color2: #E3F2FD;
+    --row-color3: #FFEBEE;
+    --adekunmi-sm: 8px;
+    --adekunmi-md: 16px;
+    --adekunmi-lg: 24px;
+    --radius: 12px;
+    --font-family: 'poppins', sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    min-height: 100vh; 
+    background-color: var(--primary-color);
+    
+
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+    /* */
+}
+.card-menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;    
+    gap: var(--adekunmi-lg);
+    border-radius: var(--adekunmi-sm);    
+}
+.menu-title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.menu-title h1{
+    color: var(--title-color);
+    margin-bottom: var(--adekunmi-md);
+}
+.menu-title p{
+    color: var(--title-color);
+    padding-bottom: var(--adekunmi-md);
+}
+.card-menu section{
+    flex: 1 1 0%;
+    min-width: 280px;    
+    display: flex;
+    flex-direction: column;      
+    background-color: var(--secondary-color);    
+    padding: var(--adekunmi-lg); 
+    border-radius: var(--radius);  
+    gap: var(--adekunmi-lg); 
+}
+
+.menu-list{
+   display: flex; 
+   flex-direction: column;  
+   width: 100%; 
+   gap: 12px; 
+   padding: 0;   
+   list-style-position: inside;
+
+}
+.menu-list li{
+    display: flex;     
+    justify-content: space-between;
+    align-items: center;  
+    text-align: center;  
+    padding: 0;
+    font-family: var(--font-family);    
+    font-weight: 600;    
+       
+}
+.card-menu section:first-child h2{
+    color: var(--header-color1);        
+    text-align: center;
+    border-bottom: 2px solid var(--price-color1);
+    padding-bottom: var(--adekunmi-sm);
+    width: 100%;    
+}
+.card-menu section:first-child .menu-list li span{
+    color: var(--price-color1);
+    font-weight: bold;
+}
+.card-menu section:nth-child(2) h2 {
+    color: var(--header-color2);
+    text-align: center;
+    border-bottom: 2px solid var(--price-color2);
+    padding-bottom: var(--adekunmi-sm);
+    width: 100%;
+}
+.card-menu section:nth-child(2) .menu-list li span{
+    color: var(--price-color2);
+    font-weight: bold;
+   
+}
+.card-menu section:last-child h2{
+    color: var(--header-color3);
+    text-align: center;
+    border-bottom: 2px solid var(--price-color3);
+    padding-bottom: var(--adekunmi-sm);
+    width: 100%;
+}
+
+.card-menu section:last-child .menu-list li span{
+    color: var(--price-color3);
+    font-weight: bold;    
+} 
+.card-menu section:first-child .menu-list li:nth-child(odd){
+    background-color: var(--row-color1);    
+    padding: var(--adekunmi-md);
+    
+}
+.card-menu section:nth-child(2) .menu-list li:nth-child(-n+4):not(:nth-child(3)){
+    background-color: var(--row-color2);
+    padding: var(--adekunmi-md);    
+}
+.card-menu section:last-child .menu-list li:nth-child(-n+4):not(:nth-child(3)){
+    background-color: var(--row-color3);
+    padding: var(--adekunmi-md);
+}
+
+    
+
+    
+
